@@ -1,0 +1,6 @@
+{
+  "id": "xss-new",
+  "pattern": "(?:(?:\"|'|\\]|\\}|\\\\|\\d|(?:nan|infinity|true|false|null|undefined|symbol|math)|`|\\-|\\+)+[)]*;?((?:\\s|-|~|!|\\{\\}|\\|\\||\\+)*.*(?:.*=.*)))",
+  "engine": "backtracking",
+  "budget_ms": 0
+}

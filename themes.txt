@@ -1,0 +1,13 @@
+# slug | title | principle. Order here is the order in THEMES.md.
+config-is-deployment | Config pushes are deployments | Rules, feature files, flags and customer settings can take production down as surely as a binary can. Give them the same canary, health gate and rollback.
+blast-radius | Limit the blast radius | Assume the change or component will fail, then decide in advance how much is allowed to fail with it.
+fail-safe-input | Internal input is still input | Data produced by your own systems can be malformed. Validate it, bound it, and keep the last known-good version when it is wrong.
+reversible-change | Make big changes reversible | Split a risky migration into steps that can each be tested, measured and undone.
+practise-failure | Practise failure | A recovery path that has never been used is a guess. Exercise it while people are awake and nothing is on fire.
+partial-failure | Expect partial failure | Requests time out, instances vanish and 100% is never the target. Design callers and services for that.
+measure-user-impact | Measure what users feel | Pick a signal close to the user's experience and let it settle arguments about speed, risk and success.
+protect-the-datastore | Protect the datastore | The database is usually the hardest thing to scale and the worst thing to lose. Shape the traffic before it arrives.
+boundaries | Boundaries before network calls | Clear ownership and narrow interfaces give most of the benefit. Splitting into services is a separate decision.
+boring-tech | Prefer technology you understand | Depth in a few well-known tools beats novelty. New technology has to earn its operational cost.
+small-team-leverage | Small teams need leverage | Narrow scope, automation and owning the stack let few people run a lot.
+do-the-arithmetic | Do the arithmetic first | A few minutes of rough numbers rules out bad designs and bad bills before anyone builds them.

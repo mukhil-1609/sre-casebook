@@ -1,0 +1,6 @@
+{
+  "id": "known-good",
+  "pattern": "<script",
+  "engine": "backtracking",
+  "budget_ms": 0
+}
