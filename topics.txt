@@ -1,0 +1,13 @@
+# slug | title. The first topic on a page is its main category.
+reliability | Site reliability engineering
+distributed-systems | Distributed systems
+kubernetes | Kubernetes and container orchestration
+cloud | Cloud infrastructure
+delivery | CI/CD and deployment engineering
+databases | Database architecture and scaling
+networking | Networking and traffic management
+observability | Observability and incident management
+security | Security engineering
+performance | Performance engineering
+architecture | System architecture
+resilience | Fault tolerance and disaster recovery

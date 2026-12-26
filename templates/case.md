@@ -3,32 +3,76 @@ title: TODO
 org: TODO
 year: TODO
 kind: incident
-status: unread
 order: ORDER
+difficulty: intermediate
+topics: reliability
+technologies: TODO
+problem: TODO: the engineering problem, in one sentence.
+decision: TODO: the main architectural decision, in one sentence.
+takeaway: TODO: the lesson, in one sentence.
 ---
 # TODO
 
 > TODO: the case in one sentence.
 
-## Context
+## Background and architecture
 
-TODO: what the system was, and why it mattered.
+TODO: what the system was and how it was built. Use a diagram if it helps.
 
-## Failure or decision
+```mermaid
+flowchart LR
+  A["Part"] --> B["Part"]
+  classDef bad stroke:#d1493f,stroke-width:2.5px
+  class B bad
+```
 
-TODO: what happened, or what they chose, with times and numbers.
+*TODO: what the diagram shows.*
 
-## Mechanism
+## The engineering problem
+
+TODO: the conflict that made this difficult.
+
+## What failed or was decided
+
+TODO: a timeline for an incident, or the decision and what it excluded.
+
+## Root cause and mechanism
 
 TODO: how it worked, in enough detail to explain at a whiteboard.
 
-## Lesson
+## Impact
 
-TODO
+TODO: numbers, and who felt it.
+
+## Diagnosis and resolution
+
+TODO: what misled them, what found it, what fixed it.
+
+## Lessons
+
+**From the authors:**
+
+- TODO
+
+**Our reading:**
+
+- TODO
+
+## Trade-offs and alternatives
+
+| Option | What you gain | What it costs |
+|---|---|---|
+| TODO | TODO | TODO |
+
+## What to learn from this
+
+You should be able to:
+
+- TODO
 
 ## Would this hit us?
 
-- [ ] TODO: a question you can answer by looking at a real config, dashboard or repo.
+- [ ] TODO: a question you can answer by looking at a real config, dashboard or repo. *Look at:* TODO
 
 **My notes:**
 
@@ -36,13 +80,20 @@ TODO
 
 - `blast-radius`: TODO: how the theme shows up here.
 
+## Related cases
+
+- `cloudflare-2019-regex`: TODO: why they belong together.
+
 ## Flashcards
 
 **Q:** TODO
 **A:** TODO
 
-## Links
+## Sources
 
-- [TODO](https://example.com)
+- **Original, read in full:** [TODO](https://example.com). TODO: what it is good for.
+- **Secondary, excerpts only:** [TODO](https://example.com).
 
-**Checked:** TODO: which facts were confirmed, where, and when. Mark unconfirmed ones in the text with †.
+## Evidence
+
+TODO: what was checked, against what, on which date, and what the sources do not say. Mark facts from secondary sources with ‡ and unverified ones with † in the text.

@@ -196,9 +196,34 @@ func observe(targets []string, d time.Duration) []stats {
 	return out
 }
 
+// waitHealthy waits until an edge answers quickly again. After a rollback, matches that
+// are already running still use its CPU, and a canary on a sick edge proves nothing.
+func waitHealthy(target string, limit time.Duration) error {
+	client := &http.Client{Timeout: clientTimeout}
+	for deadline, good := time.Now().Add(limit), 0; time.Now().Before(deadline); time.Sleep(50 * time.Millisecond) {
+		start := time.Now()
+		resp, err := client.Post("http://"+target+"/", "application/json", strings.NewReader(body))
+		if err != nil {
+			good = 0
+			continue
+		}
+		resp.Body.Close()
+		if resp.StatusCode != http.StatusOK || time.Since(start) > 50*time.Millisecond {
+			good = 0
+		} else if good++; good == 10 {
+			return nil
+		}
+	}
+	return fmt.Errorf("%s is not healthy: run `make rollback` before releasing anything", target)
+}
+
 func canary(rulePath, safePath string, d time.Duration) error {
 	rule, err := readRule(rulePath)
 	if err != nil {
+		return err
+	}
+	fmt.Println("checking that the canary edge is healthy first...")
+	if err := waitHealthy(edges[0], 15*time.Second); err != nil {
 		return err
 	}
 	if err := push(rule, edges[:1]); err != nil {

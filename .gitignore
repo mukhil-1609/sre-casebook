@@ -1,3 +1,5 @@
 .run/
 bin/
 __pycache__/
+progress/progress.tmp
+progress/progress.backup.json
